@@ -1,0 +1,20 @@
+---
+
+### 4. Advanced README
+```markdown
+# Project Name
+
+## Description
+Detailed explanation of the project.
+
+## Architecture
+Diagram or description of system design.
+
+## API
+| Endpoint | Method | Description |
+|----------|--------|------------|
+| /users   | GET    | Get users  |
+
+## Testing
+```bash
+npm test
